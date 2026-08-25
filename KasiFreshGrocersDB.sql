@@ -24,7 +24,7 @@ CREATE table Branches (
   BranchName nvarchar(100) not null,
   Township nvarchar(100),
   Province nvarchar(50),
-  ManagerName nvarchar(100)
+  ManagerName nvarchar(100) 
 );
 GO
 
